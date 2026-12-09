@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jose Flores — autonomous vehicle operations, IT support, and cybersecurity.">
+  <title>Jose Flores | Professional Profile</title>
+  <style>
+    :root { color-scheme: dark; --navy:#10263d; --teal:#18a6a6; --ink:#eaf1f6; --muted:#b8c8d5; --panel:#17334d; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); background:linear-gradient(145deg,#0b1b2b,#163b53); }
+    main { width:min(100% - 32px,980px); margin:0 auto; padding:56px 0 72px; }
+    header { text-align:center; margin-bottom:30px; }
+    h1 { margin:0 0 8px; font-size:clamp(2rem,5vw,3.25rem); letter-spacing:.04em; }
+    .email { color:#8ce0dc; text-decoration:none; font-size:1.05rem; }
+    .email:hover { text-decoration:underline; }
+    .intro { max-width:720px; margin:22px auto 34px; color:var(--muted); text-align:center; line-height:1.7; font-size:1.05rem; }
+    .resume-card { background:var(--panel); border:1px solid rgba(255,255,255,.12); border-radius:18px; padding:14px; box-shadow:0 22px 65px rgba(0,0,0,.3); }
+    .resume-card img { display:block; width:100%; height:auto; border-radius:8px; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:22px; }
+    .button { display:inline-block; padding:12px 19px; border-radius:999px; background:var(--teal); color:#06242b; font-weight:700; text-decoration:none; transition:transform .15s ease,filter .15s ease; }
+    .button:hover { transform:translateY(-2px); filter:brightness(1.08); }
+    .button.secondary { background:transparent; color:var(--ink); border:1px solid rgba(255,255,255,.35); }
+    footer { margin-top:34px; text-align:center; color:#91a8b9; font-size:.9rem; }
+    @media(max-width:600px) { main { padding-top:36px; } .resume-card { padding:7px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1></h1>
+      <a class="email" href="mailto:tekwebdev1@protonmail.com"></a>
+    </header>
+    <p class="intro">
+       </p>
+    <section class="resume-card" aria-label="Resume">
+      <img src="resume.png" alt="Jose Flores professional resume">
+    </section>
+    <nav class="actions" aria-label="Resume actions">
+      <a class="button" href="resume.png" download="Jose_Flores_Resume.png">Download resume</a>
+      <a class="button secondary" href="mailto:tekwebdev1@protonmail.com">Contact me</a>
+    </nav>
+    <footer>© <span id="year"></span> Jose Flores</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
